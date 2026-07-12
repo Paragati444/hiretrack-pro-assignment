@@ -3,7 +3,7 @@ An enterprise-grade Applicant Tracking System (ATS) designed to streamline candi
 
 Live Demo → https://hiretrack-pro-assignment-w28i.vercel.app
 
-Demo Video → Watch the walkthrough on Loom
+Demo Video → https://www.loom.com/share/a0f61632f6744e73a89576876308fb7d?t=475
 
 Features
 Candidate Pipeline: Efficiently manage applicants through different recruitment stages.
